@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits - AgriVage</title>
+    <link rel="stylesheet" href="style/produits.css">
+    <style>
+                /* ================== Page Header avec animation ================== */
+        .product-header {
+            width: 100%;
+            height: 60vh;
+            min-height: 400px;
+            overflow: hidden;
+            position: relative;
+            background-image: url('images/05.jpg');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            animation: changeBackground 20s infinite ease-in-out;
+        }
+        .product-header .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .product-header h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .product-header p {
+            color: var(--white);
+            font-size: 1.4rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @keyframes changeBackground {
+            0% { background-image: url('images/07.jpg'); }
+            20% { background-image: url('images/05.jpg'); }
+            40% { background-image: url('images/06.jpg'); }
+            60% { background-image: url('images/03.jpg'); }
+            80% { background-image: url('images/08.jpg'); }
+            100% { background-image: url('images/02.jpg'); }
+        }
+
+        .product-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3));
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+   
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/log.png" alt="Logo AgriVage" class="logo-image">
+                    <h1>Jérôme AgriVage</h1>
+                </a>
+            </div>
+
+            <button class="mobile-menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+            <nav role="navigation">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="produits.html" class="active">Produits</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    
+    <section class="product-header">
+        <div class="container">
+            <h1>Nos Produits</h1>
+            <p>Découvrez notre gamme complète de produits frais et naturels</p>
+        </div>
+    </section>
+
+    
+    <section class="filters">
+        <div class="container">
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="category-filter">Catégorie:</label>
+                    <select id="category-filter">
+                        <option value="all">Toutes les catégories</option>
+                        <option value="agricultural">Produits agricoles</option>
+                        <option value="fruits">Produits fruitiers</option>
+                        <option value="livestock">Produits d'élevage</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="sort-filter">Trier par:</label>
+                    <select id="sort-filter">
+                        <option value="name">Nom (A-Z)</option>
+                        <option value="name-desc">Nom (Z-A)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="agricoles" class="product-category">
+        <div class="container">
+            <div class="section-title">
+                <h2>Produits Agricoles</h2>
+                <p>Légumes frais cultivés localement selon des méthodes durables</p>
+            </div>
+            <div class="products-grid" id="agricultural-products"></div>
+        </div>
+    </section>
+
+    
+    <section id="fruitiers" class="product-category">
+        <div class="container">
+            <div class="section-title">
+                <h2>Produits Fruitiers</h2>
+                <p>Fruits juteux et savoureux récoltés à pleine maturité</p>
+            </div>
+            <div class="products-grid" id="fruit-products"></div>
+        </div>
+    </section>
+
+    
+    <section id="elevage" class="product-category">
+        <div class="container">
+            <div class="section-title">
+                <h2>Produits d'Élevage</h2>
+                <p>Viandes et œufs de qualité provenant d'animaux élevés en plein air</p>
+            </div>
+            <div class="products-grid" id="livestock-products"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>AgriVage</h3>
+                    <p>Votre partenaire pour des produits agricoles frais et de qualité, directement de la ferme à votre table.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Catégories</h3>
+                    <ul>
+                        <li><a href="produits.html#agricoles">Produits agricoles</a></li>
+                        <li><a href="produits.html#fruitiers">Produits fruitiers</a></li>
+                        <li><a href="produits.html#elevage">Produits d'élevage</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 AgriVage. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/produits.js"></script>
+</body>
+</html>

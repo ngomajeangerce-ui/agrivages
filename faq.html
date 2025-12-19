@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - AgriVage</title>
+    <link rel="stylesheet" href="style/faq.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/log.png" alt="Logo AgriVage" class="logo-image">
+                    <h1>Jérôme AgriVage</h1>
+                </a>
+            </div>
+
+            <button class="mobile-menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+            <nav role="navigation">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html" class="active">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Foire Aux Questions</h1>
+            <p>Trouvez rapidement des réponses à vos questions les plus fréquentes</p>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-container">
+
+                <div class="faq-categories">
+                    <button class="faq-category-btn active" data-category="all">Toutes les questions</button>
+                    <button class="faq-category-btn" data-category="commande">Commandes</button>
+                    <button class="faq-category-btn" data-category="produits">Produits</button>
+                    <button class="faq-category-btn" data-category="livraison">Livraison</button>
+                    <button class="faq-category-btn" data-category="paiement">Paiement</button>
+                </div>
+
+                <div class="faq-search">
+                    <input type="text" class="search-input" placeholder="Rechercher une question...">
+                </div>
+
+
+                <div class="faq-list">
+
+                    <h2 class="faq-section-title" data-category="commande">Commandes</h2>
+                    
+                    <div class="faq-item" data-category="commande">
+                        <div class="faq-question">
+                            <h3>Comment puis-je passer une commande ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Vous pouvez passer commande de plusieurs façons :</p>
+                            <ul>
+                                <li>Directement via notre site web en naviguant dans la section "Produits"</li>
+                                <li>Par téléphone au +242 06 969 1866 ou +242 05 575 7974</li>
+                                <li>Par email à contact@agrivage.fr</li>
+                                <li>En vous rendant directement à notre ferme</li>
+                            </ul>
+                            <p>Nous recommandons de commander au moins 48h à l'avance pour garantir la disponibilité des produits.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="commande">
+                        <div class="faq-question">
+                            <h3>Quels sont les délais de commande minimum ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Pour les commandes standards, nous recommandons un préavis de 48 heures. Cependant, pour les commandes spéciales ou volumes importants, un délai de 3 à 5 jours ouvrables est recommandé.</p>
+                            <p>Pour les commandes urgentes, contactez-nous directement par téléphone pour vérifier la disponibilité.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="faq-section-title" data-category="produits">Produits</h2>
+                    
+                    <div class="faq-item" data-category="produits">
+                        <div class="faq-question">
+                            <h3>Vos produits sont-ils biologiques ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Oui, tous nos produits sont cultivés selon des méthodes d'agriculture durable et biologique. Nous n'utilisons pas de pesticides chimiques, d'herbicides synthétiques ou d'engrais artificiels.</p>
+                            <p>Nos animaux sont élevés en plein air avec une alimentation naturelle et sans antibiotiques préventifs.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="produits">
+                        <div class="faq-question">
+                            <h3>Comment sont conditionnés vos produits ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nous utilisons des emballages écologiques et réutilisables :</p>
+                            <ul>
+                                <li>Caisses en bois pour les fruits et légumes</li>
+                                <li>Sacs en papier recyclé</li>
+                                <li>Cartons recyclables pour les œufs</li>
+                                <li>Viandes emballées sous vide avec des matériaux biodégradables</li>
+                            </ul>
+                            <p>Nous encourageons le retour des emballages pour réutilisation.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="produits">
+                        <div class="faq-question">
+                            <h3>Proposez-vous des produits de saison ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolument ! Nous suivons le rythme des saisons pour vous offrir des produits à leur pleine maturité et avec un maximum de saveurs.</p>
+                            <p>Consultez notre page "Produits" pour voir les disponibilités saisonnières, ou contactez-nous pour connaître les produits du moment.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="faq-section-title" data-category="livraison">Livraison</h2>
+                    
+                    <div class="faq-item" data-category="livraison">
+                        <div class="faq-question">
+                            <h3>Dans quelles zones livrez-vous ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nous livrons dans toute la région de Pointe-Noire et ses environs, y compris :</p>
+                            <ul>
+                                <li>Pointe-Noire centre</li>
+                                <li>Tié-Tié</li>
+                                <li>Mvou-Mvou</li>
+                                <li>Loandjili</li>
+                                <li>Ngoyo</li>
+                                <li>Et les communes avoisinantes</li>
+                            </ul>
+                            <p>Pour les zones plus éloignées, des frais de livraison supplémentaires peuvent s'appliquer. Contactez-nous pour vérifier la disponibilité dans votre secteur.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="livraison">
+                        <div class="faq-question">
+                            <h3>Quels sont les frais et délais de livraison ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p><strong>Frais de livraison :</strong></p>
+                            <ul>
+                                <li>Gratuit pour les commandes supérieures à 50 000 FCFA dans Pointe-Noire centre</li>
+                                <li>5 000 FCFA pour les commandes de moins de 50 000 FCFA</li>
+                                <li>Sur devis pour les zones éloignées</li>
+                            </ul>
+                            <p><strong>Délais de livraison :</strong></p>
+                            <ul>
+                                <li>24 à 48 heures pour Pointe-Noire centre</li>
+                                <li>48 à 72 heures pour les zones périphériques</li>
+                            </ul>
+                            <p>Les livraisons sont effectuées du lundi au samedi de 8h à 18h.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="livraison">
+                        <div class="faq-question">
+                            <h3>Puis-je récupérer ma commande directement à la ferme ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Oui, vous pouvez venir récupérer votre commande directement à notre ferme. C'est même encouragé ! Vous pourrez ainsi :</p>
+                            <ul>
+                                <li>Visiter nos installations</li>
+                                <li>Rencontrer nos équipes</li>
+                                <li>Choisir vos produits sur place</li>
+                                <li>Bénéficier de -10% sur votre commande</li>
+                            </ul>
+                            <p>Nos horaires de retrait sont du lundi au samedi de 8h à 19h.</p>
+                        </div>
+                    </div>
+
+                    <h2 class="faq-section-title" data-category="paiement">Paiement</h2>
+                    
+                    <div class="faq-item" data-category="paiement">
+                        <div class="faq-question">
+                            <h3>Quels modes de paiement acceptez-vous ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nous acceptons plusieurs modes de paiement pour votre convenance :</p>
+                            <ul>
+                                <li>Espèces (à la livraison ou à la ferme)</li>
+                                <li>Virement bancaire (MTN Mobile Money, Airtel Money)</li>
+                                <li>Carte bancaire (sur place uniquement)</li>
+                                <li>Chèque (uniquement pour les professionnels)</li>
+                            </ul>
+                            <p>Pour les commandes en ligne, le paiement s'effectue à la livraison.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="paiement">
+                        <div class="faq-question">
+                            <h3>Proposez-vous des facilités de paiement ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Oui, nous proposons des facilités de paiement pour nos clients réguliers :</p>
+                            <ul>
+                                <li>Paiement en plusieurs fois pour les commandes supérieures à 100 000 FCFA</li>
+                                <li>Système d'abonnement mensuel avec paiement automatique</li>
+                                <li>Cartes de fidélité avec accumulation de points</li>
+                                <li>Remises pour les commandes groupées</li>
+                            </ul>
+                            <p>Contactez-nous pour discuter des options qui vous conviennent le mieux.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="paiement">
+                        <div class="faq-question">
+                            <h3>Que faire en cas de problème avec un paiement ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>En cas de problème avec un paiement :</p>
+                            <ol>
+                                <li>Contactez immédiatement notre service client au +242 06 969 1866</li>
+                                <li>Gardez une trace de votre transaction (numéro de transaction, heure, montant)</li>
+                                <li>Ne retentez pas le paiement avant d'avoir contacté notre service</li>
+                            </ol>
+                            <p>Nous traiterons votre demande dans les plus brefs délais (généralement sous 24h).</p>
+                        </div>
+                    </div>
+
+                    <h2 class="faq-section-title" data-category="general">Général</h2>
+                    
+                    <div class="faq-item" data-category="general">
+                        <div class="faq-question">
+                            <h3>Comment devenir fournisseur chez AgriVage ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nous sommes toujours à la recherche de partenaires partageant nos valeurs. Pour devenir fournisseur :</p>
+                            <ol>
+                                <li>Envoyez-nous votre dossier de présentation à contact@agrivage.fr</li>
+                                <li>Nos équipes étudieront votre demande sous 72h</li>
+                                <li>Une visite de vos installations sera organisée</li>
+                                <li>Signature d'un contrat de partenariat</li>
+                            </ol>
+                            <p>Nous privilégions les producteurs locaux pratiquant l'agriculture durable.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="general">
+                        <div class="faq-question">
+                            <h3>Proposez-vous des visites de la ferme ?</h3>
+                            <span class="icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Oui ! Nous adorons partager notre passion avec nos clients. Nous proposons :</p>
+                            <ul>
+                                <li><strong>Visites guidées :</strong> Tous les samedis à 10h (sur réservation)</li>
+                                <li><strong>Journées portes ouvertes :</strong> 4 fois par an</li>
+                                <li><strong>Visites scolaires :</strong> Pour les écoles intéressées par l'agriculture durable</li>
+                                <li><strong>Ateliers pratiques :</strong> Jardinage, permaculture, etc.</li>
+                            </ul>
+                            <p>Contactez-nous pour réserver votre visite !</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <h2>Vous n'avez pas trouvé la réponse à votre question ?</h2>
+                    <p>Notre équipe est à votre écoute pour répondre à toutes vos interrogations.</p>
+                    <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>AgriVage</h3>
+                    <p>Votre partenaire pour des produits agricoles frais et de qualité, directement de la ferme à votre table.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Catégories</h3>
+                    <ul>
+                        <li><a href="produits.html#agricoles">Produits agricoles</a></li>
+                        <li><a href="produits.html#fruitiers">Produits fruitiers</a></li>
+                        <li><a href="produits.html#elevage">Produits d'élevage</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 AgriVage. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/faq.js"></script>
+</body>
+</html>
